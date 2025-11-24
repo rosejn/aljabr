@@ -6,8 +6,15 @@ This library is a core.matrix implementation for Clojure and Clojurescript,
 although the focus is on Clojurescript. It provides multidimensional
 arrays with cheap views and transposing.
 
+This is a fork of the original [rosejn/aljabr](https://github.com/rosejn/aljabr) with updated
+dependencies and [fixed IndexedSeq constructor for clojurescript](https://github.com/rosejn/aljabr/issues/2)
+
 ```clj
-  [thinktopic/aljabr "0.1.1"]
+  org.clojars.sigvesn/aljabr {:mvn/version "0.1.2"}
+```
+
+```clj
+  [org.clojars.sigvesn/aljabr "0.1.2"]
 ```
 
 ### Open Source History
